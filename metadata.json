@@ -1,0 +1,5 @@
+{
+  "name": "Evidence Tracker",
+  "description": "A simple app to create posts with photo evidence and detailed descriptions.",
+  "requestFramePermissions": ["camera"]
+}
